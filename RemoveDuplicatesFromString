@@ -1,0 +1,22 @@
+
+import java.util.*;
+public class RemoveDuplicatesFromString {
+    public static void main(String[]args)
+    {
+        String str="Programming";
+        Set<Character>  set = new HashSet<>();
+
+        for(char ch:str.toCharArray())
+        {
+            if(set.add(ch))
+            {
+                System.out.print(ch);
+            }
+            StringBuilder Result = new StringBuilder();
+            for(char ch:set)
+            {
+                Result.append(ch);
+            }
+            System.out.println(Result);
+        }
+    }
